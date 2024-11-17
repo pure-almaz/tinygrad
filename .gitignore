@@ -1,7 +1,6 @@
 __pycache__
 .venv/
 .venv-*/
-.vscode
 .DS_Store
 notebooks
 .*.swp
@@ -56,3 +55,4 @@ comgr_*
 *.pkl
 site/
 master_schedule.py
+config.bat
